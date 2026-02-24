@@ -1,0 +1,48 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Shell Sort Visualizer</title>
+    <link rel="stylesheet" href="shell.css" />
+  </head>
+  <body>
+    <h1>Shell Sort Visualization</h1>
+
+    <div class="main">
+      <!-- Left: array + controls -->
+      <div class="visual-side">
+        <div class="array-wrapper">
+          <div class="pointer-row" id="pointers"></div>
+          <div class="boxes-row" id="boxes"></div>
+          <div class="index-row" id="indices"></div>
+        </div>
+
+        <div class="controls">
+          <button class="btn-generate" id="btnGen" onclick="generateArray()">
+            Generate Array
+          </button>
+          <button class="btn-sort" id="btnSort" onclick="startSort()">
+            Start Shell Sort
+          </button>
+        </div>
+
+        <div class="speed-control">
+          <label>Speed:</label>
+          <input type="range" id="speed" min="50" max="1500" value="500" />
+          <span id="speedLabel">500 ms</span>
+        </div>
+
+        <div class="status" id="status"></div>
+        <div class="log" id="log"></div>
+      </div>
+
+      <!-- Right: C++ code display -->
+      <div class="code-side">
+        <div class="code-header">C++ Source Code</div>
+        <div class="code-panel" id="codePanel"></div>
+      </div>
+    </div>
+
+    <script src="shell.js"></script>
+  </body>
+</html>
